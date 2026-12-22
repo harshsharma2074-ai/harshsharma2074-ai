@@ -28,6 +28,7 @@ I'm a B.Tech CSE student (Expected 2027) at **Hindustan College of Science & Tec
 **AI & Web**  
 ![Generative AI](https://img.shields.io/badge/Generative%20AI-412991?style=flat-square&logo=openai&logoColor=white)
 ![RAG](https://img.shields.io/badge/RAG%20%26%20NLP-0A66C2?style=flat-square)
+![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=flat-square&logo=streamlit&logoColor=white)
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 
 **Cybersecurity & Developer Tools**  
@@ -41,11 +42,12 @@ I'm a B.Tech CSE student (Expected 2027) at **Hindustan College of Science & Tec
 
 ## Featured Projects
 
-| Project | Description | Tech |
-| :--- | :--- | :--- |
-| **[Vulnerability-Scanner](https://github.com/harshsharma2074-ai/Vulnerability-Scanner)** | Modular CLI scanner that detects open ports, identifies running services/versions (`-sV`), checks known vulnerable signatures, and exports scan reports. | Python, Nmap (`python-nmap`) |
-| **[Ai-Fitness-Coach](https://github.com/harshsharma2074-ai/Ai-Fitness-Coach)** | AI-powered fitness coach web app featuring personalized workout plans, voice guidance, and progress tracking. | JavaScript, Next.js, AI APIs |
-| **[MyPortfolio](https://github.com/harshsharma2074-ai/MyPortfolio)** | Responsive single-page personal portfolio highlighting projects, skills, experience, and downloadable resume. | HTML5, CSS3, JavaScript |
+| Project | Description | Tech | Links |
+| :--- | :--- | :--- | :--- |
+| **Vulnerability-Scanner** | Modular CLI scanner that detects open ports, identifies running services/versions (`-sV`), checks known vulnerable signatures, and exports scan reports. | Python, Nmap (`python-nmap`) | [Repo](https://github.com/harshsharma2074-ai/Vulnerability-Scanner) |
+| **LanguageTutor** | Interactive AI language-learning app with grammar quizzes, spoken image comprehension (Whisper + GPT-4o), and Hindi-to-English translation feedback. | Python, Streamlit, OpenAI | [Repo](https://github.com/harshsharma2074-ai/LanguageTutor) |
+| **MyPortfolio** | Responsive single-page personal portfolio highlighting projects, skills, experience, and downloadable resume. | HTML5, CSS3, JavaScript | **[Live Demo](https://harshsharma2074-ai.github.io/MyPortfolio/)** · [Repo](https://github.com/harshsharma2074-ai/MyPortfolio) |
+| **Ai-Fitness-Coach** | AI-powered fitness coach web app featuring personalized workout plans, voice guidance, and progress tracking. | JavaScript, Next.js, AI APIs | [Repo](https://github.com/harshsharma2074-ai/Ai-Fitness-Coach) |
 
 ---
 
@@ -61,6 +63,7 @@ I'm a B.Tech CSE student (Expected 2027) at **Hindustan College of Science & Tec
 
 ## Connect With Me
 
+[![Portfolio](https://img.shields.io/badge/Portfolio-Live%20Demo-0EA5E9?style=flat-square&logo=googlechrome&logoColor=white)](https://harshsharma2074-ai.github.io/MyPortfolio/)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Harsh%20Sharma-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/harsh-sharma-22706a37b)
 [![Email](https://img.shields.io/badge/Email-harshsharma2074%40gmail.com-D14836?style=flat-square&logo=gmail&logoColor=white)](mailto:harshsharma2074@gmail.com)
 [![GitHub](https://img.shields.io/badge/GitHub-harshsharma2074--ai-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/harshsharma2074-ai)
